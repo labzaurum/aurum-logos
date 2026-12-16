@@ -18,26 +18,33 @@ Aurum-Logos/
 
 ---
 
-## 📺 Canales Incluidos (117)
+## 📺 Canales Incluidos (172)
 
 * + Perfil
 * 10 Rio Negro
 * 13 RIO CUARTO
 * 24-7 Noticias
+* 5 DIAS
 * 5tv Corrientes
 * 7 MENDOZA
 * 9 MENDOZA
+* A24 PY
+* ABC TV
 * Aire de Santa Fe
 * AL JAZEERA
 * Allegro
+* AMERICA PY
 * ANTENA 3
 * Argentinisima
 * ARIRANG
+* BAND
 * BBC World News
 * BEIN SPORTS Ñ
 * Bloomberg
 * Bravo TV
+* C9N
 * Cable Y Diario
+* CANAL 10
 * CANAL 10 JUNIN
 * Canal 10 MDQ
 * Canal 10 Salta
@@ -48,6 +55,7 @@ Aurum-Logos/
 * Canal 3 Arroyito
 * Canal 3 Formosa
 * Canal 3 Pinamar
+* CANAL 4
 * Canal 4 Posadas
 * Canal 7 Bahia Blanca
 * Canal 7 Jujuy
@@ -60,8 +68,11 @@ Aurum-Logos/
 * Canal 9 Litoral
 * Canal 90 Digital
 * Canal de la ciudad
+* CANAL PRO
 * Caras TV
 * Catamarca TV
+* CAZÉ TV 1
+* CAZÉ TV 3
 * CBA 24N
 * CH 13 Corrientes
 * CH 9 Resistencia
@@ -81,34 +92,58 @@ Aurum-Logos/
 * El Chavo
 * EL REINO INFANTIL
 * ESPN DEPORTES
+* EVENTOS PY
+* EVENTS MAX BR
 * F1 TV
 * Flow Eventos
 * Flow Eventos 2
 * Flow Music
 * Fox News
 * France 24
+* GE TV
+* GEN TV
 * GH 24 HORAS
+* GLOBO SP
 * GOLDEN
 * GOLDEN EDGE
 * GOLDEN PREMIERE
+* HEI NOW
 * Hustler
 * Kanal Drama
 * Kidoo
 * La Pantera Rosa
+* LA TELE
 * Local Carlos Paz
 * Los Pitufos
 * Los Simpsons
 * LPF
+* MEGA TV
 * MixTV
 * MLS
 * NBA TV
 * NEW BRASIL
+* NPY
 * Orbe 21
+* PARAGUAY TV
+* PARAVISION
 * Pasiones
+* PLUTO ESPORTE
+* PREMIERE 1
+* PREMIERE 2
+* PREMIERE 3
+* PREMIERE 4
+* PREMIERE 5
+* PREMIERE 6
+* PREMIERE 7
+* PREMIERE 8
+* PREMIERE CLUBES
 * RADIO KZO
+* RCC
+* RECORD NEWS
 * RECORD TV
 * Señal Maria
 * SHOWSPORT
+* SNT
 * Somos Bahia Blanca
 * Somos Bell Ville
 * Somos Corrientes
@@ -122,18 +157,38 @@ Aurum-Logos/
 * Somos Salta-Jujuy
 * Somos STF
 * Somos Tucuman
+* SPORTV
+* SPORTV 2
+* SPORTV 3
+* SURTV
 * T5 Satelital
+* TELEDOCE
+* TELEFUTURO
 * Telemax
 * TELEMUNDO DALLAS
 * Telenovelas
 * Telesol SJ
 * Teve Ciudad
+* TIGO 1
+* TIGO 3
+* TIGO EVENTOS 2
+* TIGO PLUS
+* TNU
 * Tom y Jerry
+* TRACE BRASIL
+* TRECE
 * TV 5 MONDE
+* TV BRASIL
 * TV CHILE
 * TV España
 * TV GALICIA
 * UCL
+* UNICANAL
+* UNION TV
 * UNIVERSIDAD LP
 * Universidad MDQ
+* Universo
+* VENUS MEDIA
 * Vorterix
+* VS SPORTS
+* ÑANDUTI
