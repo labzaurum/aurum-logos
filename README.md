@@ -18,7 +18,7 @@ Aurum-Logos/
 
 ---
 
-## 📺 Canales Incluidos (116)
+## 📺 Canales Incluidos (117)
 
 * + Perfil
 * 10 Rio Negro
@@ -124,6 +124,7 @@ Aurum-Logos/
 * Somos Tucuman
 * T5 Satelital
 * Telemax
+* TELEMUNDO DALLAS
 * Telenovelas
 * Telesol SJ
 * Teve Ciudad
