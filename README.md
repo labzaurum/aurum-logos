@@ -18,7 +18,7 @@ Aurum-Logos/
 
 ---
 
-## 📺 Canales Incluidos (172)
+## 📺 Canales Incluidos (173)
 
 * + Perfil
 * 10 Rio Negro
@@ -107,6 +107,7 @@ Aurum-Logos/
 * GOLDEN
 * GOLDEN EDGE
 * GOLDEN PREMIERE
+* GRAN HERMANO CHILE
 * HEI NOW
 * Hustler
 * Kanal Drama
