@@ -18,7 +18,7 @@ Aurum-Logos/
 
 ---
 
-## 📺 Canales Incluidos (173)
+## 📺 Canales Incluidos (176)
 
 * + Perfil
 * 10 Rio Negro
@@ -192,4 +192,7 @@ Aurum-Logos/
 * VENUS MEDIA
 * Vorterix
 * VS SPORTS
+* WWE HD
+* WWE NETFLIX PPVS
+* WWE NETWORK HD
 * ÑANDUTI
