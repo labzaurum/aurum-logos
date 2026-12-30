@@ -18,7 +18,7 @@ Aurum-Logos/
 
 ---
 
-## 📺 Canales Incluidos (176)
+## 📺 Canales Incluidos (177)
 
 * + Perfil
 * 10 Rio Negro
@@ -184,6 +184,7 @@ Aurum-Logos/
 * TV España
 * TV GALICIA
 * UCL
+* UFC PASS 001
 * UNICANAL
 * UNION TV
 * UNIVERSIDAD LP
